@@ -1,1 +1,45 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perform Spin</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f4f4f4;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+      display: block;
+    }
+    .fallback {
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .fallback a {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 24px;
+      background-color: #0969da;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <iframe src="./document.pdf" title="Perform Spin Document">
+    <div class="fallback">
+      <p>Your browser cannot display this PDF inline.</p>
+      <a href="./document.pdf">Open Document (PDF)</a>
+    </div>
+  </iframe>
+</body>
+</html>
