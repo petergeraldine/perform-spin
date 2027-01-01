@@ -18,28 +18,52 @@
       border: none;
       display: block;
     }
-    .fallback {
-      text-align: center;
+    .mobile-view {
+      display: none;
+      height: 100vh;
+      box-sizing: border-box;
       padding: 40px 20px;
+      text-align: center;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
     }
-    .fallback a {
+    .mobile-view h1 {
+      margin: 0 0 12px;
+      font-size: 1.5rem;
+      color: #1f2328;
+    }
+    .mobile-view p {
+      margin: 0 0 24px;
+      color: #57606a;
+      max-width: 320px;
+    }
+    .mobile-view a {
       display: inline-block;
-      margin-top: 12px;
-      padding: 12px 24px;
+      padding: 14px 28px;
       background-color: #0969da;
       color: #ffffff;
       text-decoration: none;
-      border-radius: 6px;
+      border-radius: 8px;
       font-weight: 600;
+      font-size: 1rem;
+    }
+    @media (max-width: 768px) {
+      iframe {
+        display: none;
+      }
+      .mobile-view {
+        display: flex;
+      }
     }
   </style>
 </head>
 <body>
-  <iframe src="./document.pdf" title="Perform Spin Document">
-    <div class="fallback">
-      <p>Your browser cannot display this PDF inline.</p>
-      <a href="./document.pdf">Open Document (PDF)</a>
-    </div>
-  </iframe>
+  <iframe src="./document.pdf" title="Perform Spin Document"></iframe>
+  <div class="mobile-view">
+    <h1>Perform Spin</h1>
+    <p>Tap below to view the full multi-page PDF document.</p>
+    <a href="./document.pdf">Open Full PDF</a>
+  </div>
 </body>
 </html>
